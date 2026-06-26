@@ -1,0 +1,92 @@
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  height:100%;
+  width: 90%;
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-top:50px;
+  background-image: url(../public/images/NebulaCustom.png);
+   background-size: cover; 
+  background-color: lightyellow;
+}
+
+.app {
+  display: flex;
+  border-style: solid;
+  border-color: yellow;
+}
+
+header h2 {
+  margin-top: 20px;
+}
+
+header h1 {
+  color: red;
+  font-size: 5rem;
+  margin-bottom: 0;
+  margin-left: 10px;
+  margin-top: 20px;
+  margin-right: 10rem;
+}
+
+ header  {
+  display: flex;
+  flex-direction: row;
+  background-color: darkblue;
+  color: yellow;
+  border-style: solid;
+  border-color: yellow;
+  border-width: 5Px;
+  font-size: 1rem;
+  margin-right: 100px;
+}
+
+ul {
+  display: inline-flex;
+  margin-left: 25%;
+  border-style: solid;
+  color: blue;
+  background-color: lightgreen;
+
+}
+
+li {
+  display: inline-flex;
+  font-size: 2rem;
+  margin-right: 30px;
+  padding: 20px;
+}
+
+
+section {
+  display: inline-flex;
+  margin-right: 5rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  width: 20%;
+  border-style: solid;
+  border-color: red;
+  border-width: 2px;
+  color: black;
+  background-color: white;
+  padding: 20px;
+}
+
+section p {
+  margin-left: 20px;
+}
+
+.footer-box {
+  display: inline-flex;
+  text-align: center;
+  padding: 1rem 0;
+  background-color: blue;
+  color: #fff;
+  margin-top: 2rem;
+}
+
+
+
+
